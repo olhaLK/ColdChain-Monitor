@@ -1,0 +1,44 @@
+# Віртуальне середовище
+.venv/
+venv/
+
+# Тимчасові файли Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Налаштування IDE
+.idea/
+.vscode/
+
+# Конфіденційні дані
+.env
+credentials/
+serviceAccountKey.json
+firebase_credentials.json
+*firebase-adminsdk*.json
+.streamlit/secrets.toml
+
+# Локальна база даних
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Згенеровані дані
+data/*.csv
+data/raw/
+data/processed/
+data/compressed/
+data/analytics/
+data/firebase/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Архіви
+*.zip
+
+# Системні файли
+.DS_Store
+Thumbs.db
